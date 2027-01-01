@@ -119,7 +119,7 @@ importers:
         version: 3.989.0
       '@better-auth/expo':
         specifier: ^1.7.7
-        version: 1.7.7(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(better-call@1.4.0(zod@4.6.7))(jose@6.2.12)(kysely@0.29.6)(nanostores@1.5.5))(better-auth@1.7.7(drizzle-orm@0.45.2(@cloudflare/workers-types@4.20260213.0)(gel@2.2.0)(kysely@0.29.6))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(vitest@5.0.3(@types/node@26.6.12)(vite@8.3.7(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.21.0))))
+        version: 1.7.7(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(better-call@1.4.0(zod@4.6.7))(jose@6.2.12)(kysely@0.29.6)(nanostores@1.5.5))(better-auth@1.7.7(drizzle-orm@0.45.2(@cloudflare/workers-types@5.20261225.1)(gel@2.2.0)(kysely@0.29.6))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(vitest@5.0.3(@types/node@26.6.12)(vite@8.3.7(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.21.0))))
       '@survey/database':
         specifier: workspace:*
         version: link:../../packages/database
@@ -131,10 +131,10 @@ importers:
         version: 1.0.20
       better-auth:
         specifier: ^1.7.7
-        version: 1.7.7(drizzle-orm@0.45.2(@cloudflare/workers-types@4.20260213.0)(gel@2.2.0)(kysely@0.29.6))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(vitest@5.0.3(@types/node@26.6.12)(vite@8.3.7(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.21.0)))
+        version: 1.7.7(drizzle-orm@0.45.2(@cloudflare/workers-types@5.20261225.1)(gel@2.2.0)(kysely@0.29.6))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(vitest@5.0.3(@types/node@26.6.12)(vite@8.3.7(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.21.0)))
       drizzle-orm:
         specifier: ^0.45.2
-        version: 0.45.2(@cloudflare/workers-types@4.20260213.0)(gel@2.2.0)(kysely@0.29.6)
+        version: 0.45.2(@cloudflare/workers-types@5.20261225.1)(gel@2.2.0)(kysely@0.29.6)
       hono:
         specifier: ^4.13.16
         version: 4.13.16
@@ -147,10 +147,10 @@ importers:
     devDependencies:
       '@cloudflare/vitest-pool-workers':
         specifier: ^0.12.12
-        version: 0.12.12(@cloudflare/workers-types@4.20260213.0)(@vitest/runner@4.0.18)(@vitest/snapshot@4.0.18)(vitest@5.0.3(@types/node@26.6.12)(vite@8.3.7(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.21.0)))
+        version: 0.12.12(@cloudflare/workers-types@5.20261225.1)(@vitest/runner@4.0.18)(@vitest/snapshot@4.0.18)(vitest@5.0.3(@types/node@26.6.12)(vite@8.3.7(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.21.0)))
       '@cloudflare/workers-types':
-        specifier: ^4.20241218.0
-        version: 4.20260213.0
+        specifier: ^5.20261225.1
+        version: 5.20261225.1
       typescript:
         specifier: ^5.7.2
         version: 5.9.3
@@ -165,11 +165,11 @@ importers:
     dependencies:
       drizzle-orm:
         specifier: ^0.45.2
-        version: 0.45.2(@cloudflare/workers-types@4.20260213.0)(gel@2.2.0)(kysely@0.29.6)
+        version: 0.45.2(@cloudflare/workers-types@5.20261225.1)(gel@2.2.0)(kysely@0.29.6)
     devDependencies:
       '@cloudflare/workers-types':
-        specifier: ^4.20241218.0
-        version: 4.20260213.0
+        specifier: ^5.20261225.1
+        version: 5.20261225.1
       drizzle-kit:
         specifier: ^0.30.1
         version: 0.30.6
@@ -583,11 +583,11 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@cloudflare/workers-types@4.20260213.0':
-    resolution: {integrity: sha512-dr905ft/1R0mnfdT9aun4vanLgIBN27ZyPxTCENKmhctSz6zNmBOvHbzDWAhGE0RBAKFf3X7ifMRcd0MkmBvgA==}
-
   '@cloudflare/workers-types@5.20261217.1':
     resolution: {integrity: sha512-0Mav2trcrOoKasQhMZ23WjvmwMMRGfM2obbKsn24dWEq6i/75pZHy/4qNLkqrPQZjNG1N02o3zZokwbw74Zdqg==}
+
+  '@cloudflare/workers-types@5.20261225.1':
+    resolution: {integrity: sha512-3c/yTUEo8Th4aKwTkBikA+Q00JJKyvAT94K6Akj3dsopC+x0buwN1znORnK9MxG7DCCTHDugozhUjRa/ej1SJg==}
 
   '@cloudflare/workers-utils@0.67.1':
     resolution: {integrity: sha512-VOobtXfJ3bn1+SxNNywwKzP/I0hxteHygZI8hPjoxqXSBgsIARDrhCuLE3pkhiMCjSep/I9BBhaKjHKqW85otA==}
@@ -4486,18 +4486,18 @@ snapshots:
       nanostores: 1.5.5
       zod: 4.6.7
 
-  '@better-auth/drizzle-adapter@1.7.7(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(better-call@1.4.0(zod@4.6.7))(jose@6.2.12)(kysely@0.29.6)(nanostores@1.5.5))(@better-auth/utils@0.4.2)(drizzle-orm@0.45.2(@cloudflare/workers-types@4.20260213.0)(gel@2.2.0)(kysely@0.29.6))':
+  '@better-auth/drizzle-adapter@1.7.7(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(better-call@1.4.0(zod@4.6.7))(jose@6.2.12)(kysely@0.29.6)(nanostores@1.5.5))(@better-auth/utils@0.4.2)(drizzle-orm@0.45.2(@cloudflare/workers-types@5.20261225.1)(gel@2.2.0)(kysely@0.29.6))':
     dependencies:
       '@better-auth/core': 1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(better-call@1.4.0(zod@4.6.7))(jose@6.2.12)(kysely@0.29.6)(nanostores@1.5.5)
       '@better-auth/utils': 0.4.2
     optionalDependencies:
-      drizzle-orm: 0.45.2(@cloudflare/workers-types@4.20260213.0)(gel@2.2.0)(kysely@0.29.6)
+      drizzle-orm: 0.45.2(@cloudflare/workers-types@5.20261225.1)(gel@2.2.0)(kysely@0.29.6)
 
-  '@better-auth/expo@1.7.7(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(better-call@1.4.0(zod@4.6.7))(jose@6.2.12)(kysely@0.29.6)(nanostores@1.5.5))(better-auth@1.7.7(drizzle-orm@0.45.2(@cloudflare/workers-types@4.20260213.0)(gel@2.2.0)(kysely@0.29.6))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(vitest@5.0.3(@types/node@26.6.12)(vite@8.3.7(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.21.0))))':
+  '@better-auth/expo@1.7.7(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(better-call@1.4.0(zod@4.6.7))(jose@6.2.12)(kysely@0.29.6)(nanostores@1.5.5))(better-auth@1.7.7(drizzle-orm@0.45.2(@cloudflare/workers-types@5.20261225.1)(gel@2.2.0)(kysely@0.29.6))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(vitest@5.0.3(@types/node@26.6.12)(vite@8.3.7(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.21.0))))':
     dependencies:
       '@better-auth/core': 1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(better-call@1.4.0(zod@4.6.7))(jose@6.2.12)(kysely@0.29.6)(nanostores@1.5.5)
       '@better-fetch/fetch': 1.3.2
-      better-auth: 1.7.7(drizzle-orm@0.45.2(@cloudflare/workers-types@4.20260213.0)(gel@2.2.0)(kysely@0.29.6))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(vitest@5.0.3(@types/node@26.6.12)(vite@8.3.7(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.21.0)))
+      better-auth: 1.7.7(drizzle-orm@0.45.2(@cloudflare/workers-types@5.20261225.1)(gel@2.2.0)(kysely@0.29.6))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(vitest@5.0.3(@types/node@26.6.12)(vite@8.3.7(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.21.0)))
       better-call: 1.4.0(zod@4.6.7)
       zod: 4.6.7
 
@@ -4555,7 +4555,7 @@ snapshots:
     optionalDependencies:
       workerd: 1.20261217.1
 
-  '@cloudflare/vitest-pool-workers@0.12.12(@cloudflare/workers-types@4.20260213.0)(@vitest/runner@4.0.18)(@vitest/snapshot@4.0.18)(vitest@5.0.3(@types/node@26.6.12)(vite@8.3.7(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.21.0)))':
+  '@cloudflare/vitest-pool-workers@0.12.12(@cloudflare/workers-types@5.20261225.1)(@vitest/runner@4.0.18)(@vitest/snapshot@4.0.18)(vitest@5.0.3(@types/node@26.6.12)(vite@8.3.7(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.21.0)))':
     dependencies:
       '@vitest/runner': 4.0.18
       '@vitest/snapshot': 4.0.18
@@ -4563,7 +4563,7 @@ snapshots:
       esbuild: 0.27.3
       miniflare: 4.20260212.0
       vitest: 5.0.3(@types/node@26.6.12)(vite@8.3.7(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.21.0))
-      wrangler: 4.65.0(@cloudflare/workers-types@4.20260213.0)
+      wrangler: 4.65.0(@cloudflare/workers-types@5.20261225.1)
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
       - bufferutil
@@ -4599,9 +4599,9 @@ snapshots:
   '@cloudflare/workerd-windows-64@1.20261217.1':
     optional: true
 
-  '@cloudflare/workers-types@4.20260213.0': {}
-
   '@cloudflare/workers-types@5.20261217.1': {}
+
+  '@cloudflare/workers-types@5.20261225.1': {}
 
   '@cloudflare/workers-utils@0.67.1(vitest@5.0.3(@types/node@26.6.12)(vite@8.3.7(@types/node@26.6.12)(esbuild@0.19.12)(jiti@1.21.7)(tsx@4.21.0)))':
     dependencies:
@@ -6581,10 +6581,10 @@ snapshots:
 
   baseline-browser-mapping@2.9.19: {}
 
-  better-auth@1.7.7(drizzle-orm@0.45.2(@cloudflare/workers-types@4.20260213.0)(gel@2.2.0)(kysely@0.29.6))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(vitest@5.0.3(@types/node@26.6.12)(vite@8.3.7(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.21.0))):
+  better-auth@1.7.7(drizzle-orm@0.45.2(@cloudflare/workers-types@5.20261225.1)(gel@2.2.0)(kysely@0.29.6))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(vitest@5.0.3(@types/node@26.6.12)(vite@8.3.7(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.21.0))):
     dependencies:
       '@better-auth/core': 1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(better-call@1.4.0(zod@4.6.7))(jose@6.2.12)(kysely@0.29.6)(nanostores@1.5.5)
-      '@better-auth/drizzle-adapter': 1.7.7(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(better-call@1.4.0(zod@4.6.7))(jose@6.2.12)(kysely@0.29.6)(nanostores@1.5.5))(@better-auth/utils@0.4.2)(drizzle-orm@0.45.2(@cloudflare/workers-types@4.20260213.0)(gel@2.2.0)(kysely@0.29.6))
+      '@better-auth/drizzle-adapter': 1.7.7(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(better-call@1.4.0(zod@4.6.7))(jose@6.2.12)(kysely@0.29.6)(nanostores@1.5.5))(@better-auth/utils@0.4.2)(drizzle-orm@0.45.2(@cloudflare/workers-types@5.20261225.1)(gel@2.2.0)(kysely@0.29.6))
       '@better-auth/kysely-adapter': 1.7.7(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(better-call@1.4.0(zod@4.6.7))(jose@6.2.12)(kysely@0.29.6)(nanostores@1.5.5))(@better-auth/utils@0.4.2)(kysely@0.29.6)
       '@better-auth/memory-adapter': 1.7.7(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(better-call@1.4.0(zod@4.6.7))(jose@6.2.12)(kysely@0.29.6)(nanostores@1.5.5))(@better-auth/utils@0.4.2)
       '@better-auth/mongo-adapter': 1.7.7(@better-auth/core@1.7.7(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(better-call@1.4.0(zod@4.6.7))(jose@6.2.12)(kysely@0.29.6)(nanostores@1.5.5))(@better-auth/utils@0.4.2)
@@ -6601,7 +6601,7 @@ snapshots:
       nanostores: 1.5.5
       zod: 4.6.7
     optionalDependencies:
-      drizzle-orm: 0.45.2(@cloudflare/workers-types@4.20260213.0)(gel@2.2.0)(kysely@0.29.6)
+      drizzle-orm: 0.45.2(@cloudflare/workers-types@5.20261225.1)(gel@2.2.0)(kysely@0.29.6)
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
       vitest: 5.0.3(@types/node@26.6.12)(vite@8.3.7(@types/node@26.6.12)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.21.0))
@@ -6688,9 +6688,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  drizzle-orm@0.45.2(@cloudflare/workers-types@4.20260213.0)(gel@2.2.0)(kysely@0.29.6):
+  drizzle-orm@0.45.2(@cloudflare/workers-types@5.20261225.1)(gel@2.2.0)(kysely@0.29.6):
     optionalDependencies:
-      '@cloudflare/workers-types': 4.20260213.0
+      '@cloudflare/workers-types': 5.20261225.1
       gel: 2.2.0
       kysely: 0.29.6
 
@@ -7534,7 +7534,7 @@ snapshots:
       - utf-8-validate
       - vitest
 
-  wrangler@4.65.0(@cloudflare/workers-types@4.20260213.0):
+  wrangler@4.65.0(@cloudflare/workers-types@5.20261225.1):
     dependencies:
       '@cloudflare/kv-asset-handler': 0.4.2
       '@cloudflare/unenv-preset': 2.12.1(unenv@2.0.0-rc.24)(workerd@1.20260212.0)
@@ -7545,7 +7545,7 @@ snapshots:
       unenv: 2.0.0-rc.24
       workerd: 1.20260212.0
     optionalDependencies:
-      '@cloudflare/workers-types': 4.20260213.0
+      '@cloudflare/workers-types': 5.20261225.1
       fsevents: 2.3.3
     transitivePeerDependencies:
       - bufferutil
